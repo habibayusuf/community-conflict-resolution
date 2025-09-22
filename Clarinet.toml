@@ -5,18 +5,18 @@ authors = []
 telemetry = false
 cache_dir = './.cache'
 requirements = []
-[contracts.dispute-management]
-path = 'contracts/dispute-management.clar'
+[contracts.conflict-intake]
+path = 'contracts/conflict-intake.clar'
 clarity_version = 2
 epoch = 2.5
 
-[contracts.mediation-coordination]
-path = 'contracts/mediation-coordination.clar'
+[contracts.resolution-facilitation]
+path = 'contracts/resolution-facilitation.clar'
 clarity_version = 2
 epoch = 2.5
 
-[contracts.resolution-tracking]
-path = 'contracts/resolution-tracking.clar'
+[contracts.agreement-monitoring]
+path = 'contracts/agreement-monitoring.clar'
 clarity_version = 2
 epoch = 2.5
 [repl.analysis]
